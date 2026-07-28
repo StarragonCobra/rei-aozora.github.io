@@ -1,0 +1,237 @@
+/* ==========================
+   AOZORA ARCHIVE - VERSION 1
+   ========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#09090B;
+    color:#ffffff;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+
+.background{
+    position:fixed;
+    inset:0;
+    z-index:-1;
+
+    background:
+        radial-gradient(circle at top left,#7C3AED33,transparent 45%),
+        radial-gradient(circle at bottom right,#2563EB22,transparent 45%),
+        #09090B;
+}
+
+/* Navigation */
+
+.navbar{
+    position:sticky;
+    top:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(10,10,15,.45);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    z-index:100;
+}
+
+.logo{
+    font-size:1.3rem;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:24px;
+}
+
+.nav-links a{
+    color:#cfcfd8;
+    text-decoration:none;
+    transition:.25s;
+}
+
+.nav-links a:hover{
+    color:white;
+}
+
+/* Hero */
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 25px;
+}
+
+.welcome{
+
+    color:#8B5CF6;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:15px;
+}
+
+.hero h1{
+
+    font-size:clamp(3rem,8vw,5.5rem);
+
+    margin-bottom:20px;
+}
+
+.subtitle{
+
+    color:#B4B4BE;
+
+    max-width:700px;
+
+    line-height:1.8;
+
+    font-size:1.1rem;
+}
+
+.button{
+
+    margin-top:40px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#7C3AED;
+
+    padding:16px 34px;
+
+    border-radius:999px;
+
+    transition:.3s;
+}
+
+.button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(124,58,237,.45);
+}
+
+/* Cards */
+
+.cards{
+
+    width:min(1200px,90%);
+
+    margin:80px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:24px;
+}
+
+.card{
+
+    padding:32px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(14px);
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#7C3AED;
+}
+
+.card span{
+
+    font-size:2rem;
+}
+
+.card h3{
+
+    margin:18px 0 12px;
+}
+
+.card p{
+
+    color:#A1A1AA;
+
+    line-height:1.7;
+}
+
+/* Footer */
+
+footer{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+    color:#777;
+}
+
+/* Mobile */
+
+@media(max-width:800px){
+
+.navbar{
+
+flex-direction:column;
+
+gap:15px;
+}
+
+.nav-links{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:16px;
+}
+
+.hero h1{
+
+font-size:3rem;
+}
+
+}
